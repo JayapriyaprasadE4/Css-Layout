@@ -1,0 +1,142 @@
+.page{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+.grid1{
+     background-color: rgb(211, 167, 167);
+            padding: 3px;
+            border: 2px solid black;
+            font-weight: bold;
+}
+#layout{
+    display: grid;
+    width: 300px;
+     grid-template-columns: 1fr 2fr;
+     grid-template-rows: auto;
+     grid-row-gap: 5px;
+     grid-gap: 5px;
+     text-align: center;
+    
+}
+#logo{
+    grid-column: 1/6
+}
+
+#nav{
+    grid-column: 1/6;
+}
+#header{
+    grid-column: 1/6;
+}
+#sidebar{
+    grid-column: 1/2;
+}
+#Bodyarea{
+    grid-column: 2/6;
+}
+#footer{
+    grid-column: 1/6;
+}
+
+#layout2{
+
+display: grid;
+    width: 600px;
+     grid-template-columns: 1fr 1fr 1fr;
+     grid-template-rows: auto;
+     grid-row-gap: 5px;
+     grid-gap: 5px;
+     text-align: center;
+}
+.grid2{
+     background-color: rgb(211, 167, 167);
+            padding: 3px;
+            border: 2px solid black;
+            font-weight: bold;
+}
+
+#Logo{
+    grid-column: 1/8;
+
+}
+#Nav{
+    grid-column: 1/8;
+
+}
+#Header{
+    grid-column: 1/8;    
+}
+
+#Sidebar{
+    grid-column: 1/8;
+}
+#Footer{
+    grid-column: 1/8;
+}
+#layout2{
+    grid-row-gap: 5px;
+     grid-gap: 5px;
+}
+#layout3
+    {
+   display: grid;
+    width: 600px;
+     grid-template-columns: 1fr 1fr ;
+     grid-template-rows: auto;
+     grid-row-gap: 5px;
+     grid-gap: 5px;
+     text-align: center;
+}
+.grid3{
+     background-color: rgb(211, 167, 167);
+            padding: 3px;
+            border: 2px solid black;
+            font-weight: bold;}
+#logo3{
+    grid-column:1/6 ;
+}
+#sidebar3{
+    grid-column: 1/2;
+    padding: 20px;
+    min-height: 20px;
+}
+#nav3{
+    grid-column: 2/6;
+   
+}
+#header3{
+    grid-column: 2/6;
+}
+#bodyarea3{
+    grid-column: 2/6;
+}
+#footer3{
+    grid-column: 1/6;
+}
+.grid32{
+    font-weight: bold;
+}
+/* #layout4{
+    display: grid;
+    width: 600px;
+     grid-template-columns: 1fr 1fr 1fr 1fr;
+     grid-template-rows: auto;
+     grid-row-gap: 5px;
+     grid-gap: 5px;
+     text-align: center;
+}
+#logo4{
+    grid-column: 1/17;
+}
+#box4{
+grid-column: 4/17;
+grid-row: 4/17;
+}
+#Box4{
+    grid-column: 3/17;
+}
+#footer4{
+    grid-column: 1/17;
+} */

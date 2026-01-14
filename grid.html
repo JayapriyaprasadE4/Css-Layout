@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./grid.css">
+    <style>
+        .header,.nav,.sidebar,.footer,.sidebar{
+            background-color: rgb(168, 87, 87);
+            padding: 5px;
+            border: 2px solid black;
+        }
+        
+        
+        #box{
+             grid-template-columns: 1fr 1fr 1fr;
+             /* grid-row-gap: 5px; */
+             grid-gap: 5px;
+
+        }
+        .header{
+            grid-column: 1/4;
+        }
+        .nav{
+            grid-column: 1/2;
+        }
+        .sidebar{
+            grid-column: 2/4;
+        }
+
+        .footer{
+            grid-column: 1/4;
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <div style="display: grid; width: 300px; height:300px;background-color: brown;" id="layout">
+            <div class="grid1" id="logo">Logo</div>
+           <div class="grid1" id="nav">Navigation</div>
+           <div class="grid1" id="header">Header?Banner</div>
+           <div class="grid1" id="sidebar">SideBar</div>
+           <div class="grid1" id="Bodyarea">Bodyarea</div>
+           <div class="grid1" id="footer">Footer</div>
+        </div>
+        
+        <div id="layout2" style="width: 300px; height: 300px; background-color: brown;">
+            <div class="grid2" id="Logo">Logo</div>
+            <div class="grid2" id="Nav">Navigation</div>
+            <div class="grid2" id="Header">Header/Banner</div>
+            <div class="grid2" id="Sidebar">Intro Text Area</div>
+            <div class="grid2" id="bodyarea">Body1</div>
+            <div class="grid2" id="bodyarea">Body2</div>
+            <div class="grid2" id="bodyarea">Body3</div>
+            <div class="grid2" id="Footer">Footer</div>
+            
+        </div>
+        <div id="layout3" style="width: 300px; height: 300px; background-color: brown;">
+            <div class="grid3" id="logo3">Logo</div>
+            
+            <div class="grid32" id="sidebar3">Sidebar<br>Navigation</div>
+           
+            <div class="grid3" id="header3">Header/Banner</div>
+            <div class="grid3" id="bodyarea3">BodyArea</div>
+            <div class="grid3" id="footer3">Footer</div>
+        </div>
+
+        <!-- <div id="layout4"style="width: 300px; height: 300px; background-color: brown;" >
+            <div class="grid3" id="logo4">Logo   Navigation</div>
+            <div class= "grid3" id="box4"></div>
+             <div class= "grid3" id="box4"></div>
+              <div class= "grid3" id="box4"></div>
+               <div class= "grid3" id="box4"></div>
+                <div class= "grid3"id=box4></div>
+                 <div class= "grid3" id="box4"></div> 
+                 <div class= "grid3" id="box4"></div>
+                  <div class= "grid3" id="box4"></div>
+                   <div class= "grid3" id="box4"></div>
+                    <div class= "grid3" id="box4"></div>
+                    <div class= "grid3" id="box4"></div>
+                    <div class= "grid3" id="box4"></div>
+                
+
+                    <div class="grid3" id="Box4">Box1</div>
+                    <div class="grid3" id="Box4">Box2</div>
+                    <div class="grid3"id="Box4">Box3</div>
+                    <div class="grid3"id="footer4">Footer</div>
+                  
+        </div>
+    </div>
+ -->
+
+   
+
+    </div>
+</body>
+</html>
